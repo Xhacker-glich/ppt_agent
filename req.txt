@@ -1,0 +1,15 @@
+
+groq
+langchain
+langchain-groq
+langgraph
+langchain-core
+fastapi
+uvicorn[standard]
+python-pptx
+python-dotenv
+pydantic
+pillow
+requests
+httpx
+pypdf
