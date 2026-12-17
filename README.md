@@ -244,9 +244,9 @@ Building this project provided practical experience in:
 
 B.Tech – Computer Science & Engineering (AI & ML)
 
-- GitHub: [@silintsarojkumar](https://github.com/silintsarojkumar)
-- LinkedIn: [Saroj Kumar](https://www.linkedin.com/in/sarojkumariitm/)
-- Portfolio: [sarojkumar.vercel.app](https://sarojkumar.vercel.app/)
+- GitHub: [@ashishkumar](https://github.com/dashboard)
+- LinkedIn: [Ashish Kumar](https://www.linkedin.com/in/ashish-kumar-44401534a/)
+
 
 ---
 
